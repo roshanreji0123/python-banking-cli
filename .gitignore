@@ -1,0 +1,17 @@
+
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# JSON data files (local persistence)
+bank_info.json
+transactions.json
+notes.json
+
+
+
+
+
